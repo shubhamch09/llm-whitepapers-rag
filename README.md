@@ -1,6 +1,6 @@
 # LLM Whitepapers RAG
 
-A Retrieval-Augmented Generation (RAG) system built over the **official whitepapers / technical reports of 10 leading AI models**. Ask questions across all of them — or restrict to a single model — and get answers grounded in the papers, with citations.
+A Retrieval-Augmented Generation (RAG) system built over the **official whitepapers / technical reports of 10 leading AI models**. Ask questions across all of them - or restrict to a single model - and get answers grounded in the papers, with citations.
 
 Example questions:
 
@@ -47,7 +47,7 @@ arXiv whitepaper PDFs (10 models)
   FastAPI  /ask  →  answer + citations (source paper + page)
 ```
 
-If no local LLM is running, the API falls back to returning the most relevant passages verbatim — so it works end to end with zero API keys and zero cost.
+If no local LLM is running, the API falls back to returning the most relevant passages verbatim - so it works end to end with zero API keys and zero cost.
 
 ## Tech Stack
 
